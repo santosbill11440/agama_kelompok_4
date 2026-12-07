@@ -1,0 +1,41 @@
+/* Token desain. Teal tua dari referensi "Antariksa", perkamen dan emas dari latar yang kamu kirim. */
+:root {
+  --teal-950: #072a29;
+  --teal-900: #0b3c3a;
+  --teal-800: #0f4a47;
+  --teal-700: #175e5a;
+  --teal-500: #2f8a83;
+  --mint-100: #dcebe8;
+  --mint-50: #eff6f4;
+  --parch: #f6ecd6;
+  --parch-2: #ecdab0;
+  --gold: #c8962d;
+  --gold-hi: #e6bf6a;
+  --gold-deep: #7d5d17;
+  --brown: #5b3f22;
+  --ink: #1b2c2b;
+  --muted: #566664;
+  --line: rgba(15, 74, 71, 0.2);
+
+  --font-display: "Cormorant Garamond", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-body: "Nunito Sans", "Segoe UI", system-ui, -apple-system, Calibri, sans-serif;
+  --font-arab: "Amiri", "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic", "Geeza Pro", "DejaVu Sans", serif;
+
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+  --step-1: clamp(1.15rem, 1.05rem + 0.45vw, 1.4rem);
+  --step-2: clamp(1.6rem, 1.3rem + 1.4vw, 2.3rem);
+  --step-3: clamp(2.2rem, 1.6rem + 2.6vw, 3.6rem);
+  --step-4: clamp(2.8rem, 1.7rem + 4.6vw, 5.4rem);
+
+  --nav-h: 60px;
+  --wrap: 1180px;
+  --gutter: clamp(18px, 4.5vw, 48px);
+  --radius: 22px;
+
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-1: 160ms;
+  --dur-2: 320ms;
+  --dur-3: 700ms;
+}
